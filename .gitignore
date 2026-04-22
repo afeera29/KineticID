@@ -1,0 +1,17 @@
+# Security
+.env
+
+# Database (Don't push local user logs to the public!)
+kinetic_database.db
+kinetic_database.db-journal
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Virtual Environments (if you are using one)
+venv/
+env/
+
+# Large AI Model Files (GitHub limits files to 100MB)
+models/*.pkl
